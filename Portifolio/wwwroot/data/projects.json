@@ -1,0 +1,18 @@
+[
+  {
+    "title": "MegaBattle",
+    "studio": "Cavylabs / MadCat Corp",
+    "year": 2026,
+    "role": "Technical Artist",
+    "description": "Sci-fi roguelike where players assemble combat robots and fight with card decks.",
+    "contributions": [
+      "Custom HLSL shaders to match the art director's vision",
+      "Rigging and deformation fixes for modular characters",
+      "Textures, masks and shaders for character customization",
+      "Unity light baking tuned for quality and performance",
+      "Technical and game-feel reports on character scale, VFX size and color"
+    ],
+    "cover": "images/megabattle/cover.jpg",
+    "link": "https://store.steampowered.com/app/1602030/MegaBattle/"
+  }
+]

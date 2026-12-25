@@ -1,9 +1,26 @@
 ﻿@page "/projects"
-@using Portifolio.Components
+@inject HttpClient Http
 
-<PageTitle>Project Page</PageTitle>
-<h3>Project Page</h3>
+<PageTitle>Projects</PageTitle>
+<h3>Projects</h3>
 
-@code {
+@if (projects is null)
+{
+	<p>Loading...</p>
+}
+else
+{
+	@foreach (var item in projects)
+	{
+		<ProjectCard Project="item" />
+	}
+}
 
+@code 
+{
+	private List<Project>? projects;
+	protected override async Task OnInitializedAsync()
+	{
+		projects = await Http.GetFromJsonAsync<List<Project>>("data/projects.json");
+	}
 }
