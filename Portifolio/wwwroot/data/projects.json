@@ -14,5 +14,59 @@
     ],
     "cover": "images/megabattle/cover.png",
     "link": "https://store.steampowered.com/app/1602030/MegaBattle/"
+  },
+  {
+    "title": "Heist & Rush",
+    "studio": "Goblin With Socks Software",
+    "year": 2026,
+    "role": "Art, VFX and Design",
+    "description": "Endless motorbike chase after a bank robbery, playable in the browser and on phones. Made with Godot.",
+    "contributions": [
+      "Art, visual effects and game design in a two-person team",
+      "Cut draw calls from about 270 to 50 in the WebGL2 release build",
+      "Profiled performance with Intel VTune"
+    ],
+    "cover": "",
+    "link": "https://goblinwithsocks.itch.io/heist-n-rush"
+  },
+  {
+    "title": "Witch Clicker",
+    "studio": "",
+    "year": 2024,
+    "role": "Technical Artist",
+    "description": "Clicker and wave survival hybrid, made in one week for a game jam.",
+    "contributions": [],
+    "cover": "",
+    "link": "https://murilo-oak.itch.io/witch-clicker"
+  },
+  {
+    "title": "Duck Thief - Remastered",
+    "studio": "",
+    "year": 0,
+    "role": "Developer",
+    "description": "Game jam project, later remastered. Avoid the guards, distract them with paper clips and steal the duck.",
+    "contributions": [],
+    "cover": "",
+    "link": "https://murilo-oak.itch.io/duck-thief"
+  },
+  {
+    "title": "Dawn's Lighthouse",
+    "studio": "",
+    "year": 0,
+    "role": "",
+    "description": "",
+    "contributions": [],
+    "cover": "",
+    "link": ""
+  },
+  {
+    "title": "Audio Pong",
+    "studio": "",
+    "year": 0,
+    "role": "",
+    "description": "Undergraduate final project for my Computer Science degree at UNESP.",
+    "contributions": [],
+    "cover": "",
+    "link": ""
   }
 ]

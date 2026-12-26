@@ -1,7 +1,10 @@
 ﻿<article>
-    <img src="@Project.Cover" alt="@Project.Title" width="300" />
+    @if (!string.IsNullOrEmpty(Project.Cover))
+    {
+        <img src="@Project.Cover" alt="@Project.Title" width="300" />
+    }
     <h3>@Project.Title</h3>
-    <p>@Project.Role · @Project.Studio · @Project.Year</p>
+    <p>@Details</p>
     <p>@Project.Description</p>
     <ul>
         @foreach (var contribution in Project.Contributions)
@@ -9,9 +12,17 @@
             <li>@contribution</li>
         }
     </ul>
-    <a href="@Project.Link" target="_blank">View on Steam</a>
+    @if (!string.IsNullOrEmpty(Project.Link))
+    {
+        <a href="@Project.Link" target="_blank">View game</a>
+    }
 </article>
 
 @code {
     [Parameter] public Project Project { get; set; } = new();
+
+    // Joins only the filled fields: role, studio and year
+    private string Details => string.Join(" · ",
+        new[] { Project.Role, Project.Studio, Project.Year > 0 ? Project.Year.ToString() : "" }
+            .Where(text => !string.IsNullOrEmpty(text)));
 }
