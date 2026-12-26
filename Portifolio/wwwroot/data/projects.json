@@ -17,16 +17,16 @@
   },
   {
     "title": "Heist & Rush",
-    "studio": "Goblin With Socks Software",
+    "studio": "",
     "year": 2026,
-    "role": "Art, VFX and Design",
-    "description": "Endless motorbike chase after a bank robbery, playable in the browser and on phones. Made with Godot.",
+    "role": "Technical Artist",
+    "description": "Low-poly browser motorbike runner with a DS-era 3D look, made in Godot 4 and shipped on WebGL2.",
     "contributions": [
-      "Art, visual effects and game design in a two-person team",
-      "Cut draw calls from about 270 to 50 in the WebGL2 release build",
-      "Profiled performance with Intel VTune"
+      "Developed the visual style in a Blender test scene and matched it in-game, using 128 px pixel-art atlases and nearest filtering",
+      "Built a single building mesh with four hand-painted color variations",
+      "Cut draw calls from about 270 to 50 through batching, a camera-visibility bake, impostor cards and data-oriented design, profiling with Intel VTune"
     ],
-    "cover": "",
+    "cover": "https://cdna.artstation.com/p/assets/covers/images/104/975/894/large/murilo-carvalho-murilo-carvalho-thk.jpg?1797615580",
     "link": "https://goblinwithsocks.itch.io/heist-n-rush"
   },
   {
@@ -34,39 +34,54 @@
     "studio": "",
     "year": 2024,
     "role": "Technical Artist",
-    "description": "Clicker and wave survival hybrid, made in one week for a game jam.",
-    "contributions": [],
-    "cover": "",
+    "description": "Clicker and wave survival hybrid with a cozy witch theme, made in one week for the Crazy Web Game Jam 2024.",
+    "contributions": [
+      "Lit the environment by combining baked and dynamic lights",
+      "Adapted asset shaders from Stylized Dungeon Pack and KayKit for a cozy, Overcooked-style look",
+      "Customized PolygonParticleFX effects for spells and damage feedback"
+    ],
+    "cover": "https://cdna.artstation.com/p/assets/covers/images/088/040/272/large/murilo-ignacio-murilo-ignacio-breakdown.jpg?1747289285",
     "link": "https://murilo-oak.itch.io/witch-clicker"
   },
   {
-    "title": "Duck Thief - Remastered",
+    "title": "Duck Thief",
     "studio": "",
-    "year": 0,
-    "role": "Developer",
-    "description": "Game jam project, later remastered. Avoid the guards, distract them with paper clips and steal the duck.",
-    "contributions": [],
-    "cover": "",
-    "link": "https://murilo-oak.itch.io/duck-thief"
+    "year": 2024,
+    "role": "Developer and 3D Artist",
+    "description": "A game originally created for a game jam and later remastered with optimization techniques, built in Unreal Engine with 3D models made in Blender and hand-painted textures.",
+    "contributions": [
+      "Remastered the original game jam version in Unreal Engine, applying optimization techniques",
+      "Created 3D models in Blender",
+      "Hand-painted textures in Substance 3D Painter, complemented by some Quixel vegetation assets and textures"
+    ],
+    "cover": "https://cdnb.artstation.com/p/assets/covers/images/078/133/435/large/murilo-ignacio-murilo-ignacio-sem-titulo-1.jpg?1721275635",
+    "link": "https://www.artstation.com/artwork/Ryk6ry"
   },
   {
     "title": "Dawn's Lighthouse",
-    "studio": "",
-    "year": 0,
-    "role": "",
-    "description": "",
-    "contributions": [],
+    "studio": "TeamShrimp",
+    "year": 2021,
+    "role": "Enemy Behavior and Audio Programmer",
+    "description": "A 2D pixel art platformer in which a stranded sailor explores an old, ghost-ridden lighthouse and must keep at least one oil lamp lit to survive the night. Made for Game Jaaj 5.",
+    "contributions": [
+      "Programmed enemy behavior",
+      "Programmed the game's audio"
+    ],
     "cover": "",
-    "link": ""
+    "link": "https://gamejolt.com/games/dawnslighthouse/574359"
   },
   {
     "title": "Audio Pong",
     "studio": "",
-    "year": 0,
-    "role": "",
-    "description": "Undergraduate final project for my Computer Science degree at UNESP.",
-    "contributions": [],
+    "year": 2022,
+    "role": "Developer",
+    "description": "An accessible adaptation of Pong for people who are blind or have low vision, in Portuguese, built for Android. Undergraduate final project for my Computer Science degree at UNESP.",
+    "contributions": [
+      "Researched accessibility techniques used in games for people with visual impairments",
+      "Developed an accessible version of Pong in Unity",
+      "Analyzed usability and player feedback, with participants successfully playing the game and describing it as intuitive and fun"
+    ],
     "cover": "",
-    "link": ""
+    "link": "https://gamejolt.com/games/audio-pong/818729"
   }
 ]
